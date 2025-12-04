@@ -1,0 +1,15 @@
+# Entorno virtual de Python
+venv/
+/venv/
+
+# Base de datos local
+schedules.db
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos específicos del sistema operativo
+.DS_Store
