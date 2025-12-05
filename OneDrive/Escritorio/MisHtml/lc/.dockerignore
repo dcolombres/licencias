@@ -1,0 +1,11 @@
+# Entorno virtual de Python
+venv/
+
+# Archivos de bytecode de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos específicos del sistema operativo
+.DS_Store

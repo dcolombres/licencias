@@ -1,0 +1,9 @@
+services:
+  web:
+    # Construye la imagen a partir del Dockerfile en el directorio actual (.)
+    build: .
+    # Nombra el contenedor para una fácil identificación
+    container_name: licencias-calendar-app
+    # Mapea el puerto 5000 de la máquina host al puerto 8000 del contenedor
+    ports:
+      - "5000:8000"
